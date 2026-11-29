@@ -1,0 +1,20 @@
+Vietnam Travel Planner update
+
+Replace index.html and sw.js in your GitHub Pages folder. The complete app assets are included in this archive at the root for convenient deployment. Export your app data before updating.
+
+Implemented
+- Chronological active timelines with collapsed alternatives and flexible notes.
+- Monday morning route dependencies and Tuesday backup checkout arrangements.
+- Active-route cost projection and visible pending prices.
+- Retained booked commitments and payments with inactive-route review notices.
+- Existing transport allowance partially allocated to the two mountain rides and return from Hoi An. Remaining allowance is editable in Budget. Deduct covered amounts when adding new quotes.
+- Airport departure and arrival milestones and flight-change review flags.
+- Correct Vietnam-date label before the trip.
+- Versioned data migration and updated service-worker cache.
+- Removed duplicate legacy weather function that overrode current weather logic.
+
+Validated
+JavaScript syntax and executable logic checks passed for migration idempotence, route activation, transport/lunch replacement, cost changes, pending costs, inactive booking payments, restoration of user edits, checkout switching, timeline ordering, airport entries, pre-trip date labels, and JSON round-trip preservation.
+
+Limitations
+Browser execution could not run because Chromium is missing from this workspace. Physical iPhone, IndexedDB/offline reopen, service-worker update, stale-tab saves and interrupted saves require browser testing. Unknown kayak, backup transport and lunch prices remain pending. Late museum decisions require adjusting the displayed transfer/check-out times. Financial refunds can be recorded as negative expenses linked to the original booking; adjust its remaining obligation explicitly.
